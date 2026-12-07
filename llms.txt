@@ -1,0 +1,14 @@
+# Kinsarvik Elektro AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Kinsarvik
+- E-post: post@kinsarvik-elektro.no
+- Telefon: 919 26 962
+
+## Tjenester
+
+- Elektrisk installasjon: Installasjonsarbeid på det elektriske. Fortell oss hva du trenger, så ser vi på hvordan jobben kan gjøres.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
